@@ -3,6 +3,8 @@
 **Jinyi Ye · Lei Cao · Ding Chen · Emilio Ferrara**
 
 ![ICLR 2027](https://img.shields.io/badge/ICLR-2027-28528a)
+[![arXiv:2610.28981](https://img.shields.io/badge/arXiv-2610.28981-b31b1b.svg)](https://arxiv.org/abs/2610.28981)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 ![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776ab?logo=python&logoColor=white)
 
 [Overview](#overview) · [Quick start](#quick-start) · [Data and results](#data-and-results) · [Run new simulations](#run-new-simulations) · [Citation](#citation)
@@ -12,6 +14,10 @@
 ## Overview
 
 Would two LLM agents still cooperate if you changed how you described their roles? In our two-agent Prisoner's Dilemma experiment with GPT-5.2, the average cooperation rate was **98.2% with plain personas** and **23.0% with descriptive personas** across 30 seeds per condition. The [results table](data/plots_and_tables/sensitivity_summary_values.csv) lets you compare the same conditions across models.
+
+[![Two formats for the same persona lead to cooperation rates of 98.2% and 23.0% and opposite conclusions about whether cooperation prevails.](assets/butterfly-effect.png)](https://arxiv.org/pdf/2610.28981#page=2)
+
+*Figure 1 from the [paper](https://arxiv.org/pdf/2610.28981#page=2). Changing only the persona format shifts cooperation by 75.2 percentage points, enough to reverse the conclusion about which behavior prevails.*
 
 We study two settings where individual decisions shape collective outcomes.
 
@@ -108,3 +114,7 @@ If you use this code or data, please cite our ICLR 2027 paper.
   year = {2027},
 }
 ```
+
+## License
+
+The code is released under the [MIT License](LICENSE).
