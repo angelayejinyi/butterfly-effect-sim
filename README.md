@@ -5,7 +5,8 @@ Corresponding author: [jinyiy@usc.edu](mailto:jinyiy@usc.edu)
 
 ![ICLR 2027](https://img.shields.io/badge/ICLR-2027-28528a)
 [![arXiv:2610.28981](https://img.shields.io/badge/arXiv-2610.28981-b31b1b.svg)](https://arxiv.org/abs/2610.28981)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Code: MIT](https://img.shields.io/badge/Code-MIT-yellow.svg)](LICENSE)
+[![Data and figures: CC BY 4.0](https://img.shields.io/badge/Data%20%26%20figures-CC%20BY%204.0-0077B5.svg)](https://creativecommons.org/licenses/by/4.0/)
 ![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776ab?logo=python&logoColor=white)
 
 [Overview](#overview) · [Quick start](#quick-start) · [Data and results](#data-and-results) · [Run new simulations](#run-new-simulations) · [Citation](#citation)
@@ -118,4 +119,8 @@ If you use this code or data, please cite our ICLR 2027 paper.
 
 ## License
 
-The code is released under the [MIT License](LICENSE).
+The source code is released under the [MIT License](LICENSE).
+
+The experimental data and figures are released under the [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/).
+
+If you use this repository in your research, please [cite our paper](#citation).
