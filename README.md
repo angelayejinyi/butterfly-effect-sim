@@ -1,6 +1,7 @@
 # The Butterfly Effect in LLM Social Simulations: From Architecture Sensitivity to Robustness Audits
 
-**Jinyi Ye · Lei Cao · Ding Chen · Emilio Ferrara**
+**Jinyi Ye · Lei Cao · Ding Chen · Emilio Ferrara**<br>
+Corresponding author: [jinyiy@usc.edu](mailto:jinyiy@usc.edu)
 
 ![ICLR 2027](https://img.shields.io/badge/ICLR-2027-28528a)
 [![arXiv:2610.28981](https://img.shields.io/badge/arXiv-2610.28981-b31b1b.svg)](https://arxiv.org/abs/2610.28981)
